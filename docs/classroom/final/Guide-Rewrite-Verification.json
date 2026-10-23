@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-21",
+  "scope": "Kerala-only rewrite of study and demo guides; PDF paths unchanged",
+  "guides": {
+    "Study-Guide": {
+      "pages": 17,
+      "sha256": "79679dc626d00dc2808146539186b7b60718e8992e6ced8e2ea971d426b23d4b",
+      "scope": "Kerala only; current method selector and KNN enabled/disabled explained"
+    },
+    "Demo-Playbook": {
+      "pages": 5,
+      "sha256": "d43775699af30566cdddca472bb78e434c0eb567f39b1bfe0c9ec4c243408a57",
+      "scope": "Kerala only; current method selector and KNN enabled/disabled explained"
+    }
+  },
+  "visual_review": "All22 pages rendered and visually checked; numerical-example table revised and re-rendered",
+  "content_review": "Checked current method radio labels and the actual k=5,temperature=.07,80/20 class-vote blend against demo/app.py and src/retrieval.py",
+  "mode_distinction": "Regional fine top1 ResNet+DINO reference GPS versus classifier-only or classifier+KNN geographic class centroid",
+  "world_content_removed": true,
+  "experimental_prototypes_deployed": false
+}

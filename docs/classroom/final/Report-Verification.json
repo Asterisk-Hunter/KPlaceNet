@@ -1,0 +1,36 @@
+{
+  "date": "2026-10-22",
+  "pages": 13,
+  "sections": [
+    "1 Abstract",
+    "2 Introduction",
+    "3 Problem Statement",
+    "4 Objectives",
+    "5 Dataset Description",
+    "6 Methodology",
+    "7 Data Preprocessing",
+    "8 Exploratory Data Analysis",
+    "9 Models Used",
+    "10 Results and Evaluation",
+    "11 Discussion",
+    "12 Conclusion",
+    "13 References"
+  ],
+  "figures": 3,
+  "tables_including_cover": 4,
+  "word_count_approx": 3435,
+  "all_pages_visually_reviewed": true,
+  "title_details_confirmed": true,
+  "references": 8,
+  "all_references_cited": true,
+  "primary_paper_metadata_checked": true,
+  "pinned_code_results_dataset_links_http_status": 200,
+  "result_arithmetic_verified": true,
+  "scope": "Implemented Kerala methods only",
+  "removed": "Undeployed experiments, demo-specific examples, repeated qualifications, redundant tables, contents page and implementation-history notes",
+  "study_guide_and_demo_playbook_unchanged": true,
+  "files": {
+    "Project-Report.pdf": "43c9e2c53b25e5759ca84a72aa6a71d967017343bda05645f904ca53af0e3bc5",
+    "Project-Report.docx": "66c960bd2492da19869de8c71700a3d9bdc836d5f3b941827e07319551cf7eeb"
+  }
+}

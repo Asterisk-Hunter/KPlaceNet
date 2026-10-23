@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-21",
+  "tests": {
+    "passed": 91,
+    "command": "LD_LIBRARY_PATH=../../work/nvidia610/usr/lib .venv-gpu/bin/python -m unittest discover -s tests -q"
+  },
+  "desktop": {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "horizontal_overflow": false,
+    "fine_inference": "Kottayam successful",
+    "reference_gallery_image": [
+      438,
+      188
+    ]
+  },
+  "mobile": {
+    "viewport": [
+      390,
+      844
+    ],
+    "horizontal_overflow": false
+  },
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=9.67611027%2C76.42105103",
+  "pdf_pages": {
+    "Study-Guide": 17,
+    "Demo-Playbook": 5,
+    "Project-Report": 13,
+    "Last-Minute-Cheat-Sheet": 1,
+    "Experiment-and-Data-Notes": 4,
+    "Fine-Retrieval-Update": 2
+  },
+  "new_slides": {
+    "filename": "Fine-Retrieval-Slides.pptx",
+    "slides": 4,
+    "native_charts": 1,
+    "notes": 4,
+    "visual_review": "all four slides checked"
+  },
+  "old_deck": "L7 historical comparison; use four-slide current supplement",
+  "assets_installer": "Completed against published release; hashes verified",
+  "new_panoramax_data_deployed": false,
+  "original_main_synced": false,
+  "guides": "Kerala only: fine retrieval, classifier-only and five-neighbor class voting; World content removed",
+  "eth_ground_prototype_experiment": {
+    "deployed": false,
+    "reason": "Within5km regression exceeds.5pp guard",
+    "evidence": "docs/results/eth_ground_prototypes_20261021.md"
+  },
+  "report_updated": "2026-10-22"
+}
